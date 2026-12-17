@@ -1,4 +1,4 @@
-OHANANET PORTABLE TOOLKIT  |  v0.12
+OHANANET PORTABLE TOOLKIT  |  v0.13
 Windows pilot - 2026-12-17
 
 INSTALL
@@ -52,7 +52,7 @@ Windows path to paste into File Explorer. Browse folder opens a browser
 directory listing (if your browser permits local folder navigation).
 The catalog is never an automatic installer or boot menu.
 
-UPDATES (v0.12)
+UPDATES (v0.13)
 - Settings > Update toolkit shows the installed version and launcher.
 - In File Explorer run OhanaNet-Toolkit\CHECK FOR UPDATES.cmd.
 - The updater checks the GitHub repository for a newer release on demand,
@@ -63,7 +63,7 @@ UPDATES (v0.12)
 - New general and desktop links are maintained in Tool-downloads.json;
   Rust downloader package definitions remain in Rust-tools.json.
 
-TOOL DOWNLOADS (v0.12)
+TOOL DOWNLOADS (v0.13)
 - Open Settings to find tool collections.
 - Desktop Customization links to Microsoft PowerToys, Rainmeter, Windhawk,
   the Mond skin download page, Monterey Rainmeter and Stardock Fences. Save these files to
@@ -75,6 +75,9 @@ TOOL DOWNLOADS (v0.12)
   IrfanView is free for non-commercial use. Review license terms.
   WinUtil can change system settings; its project link is provided for
   review rather than running a downloaded script.
+  Password utilities: KeePass, KeePassXC, Bitwarden and Password Safe.
+  Keep actual vaults, key files, exports and recovery codes separate;
+  the portable toolkit is a software catalog, not a password vault.
   Save desired packages to Programs on the drive, creating it if needed.
   The browser does not install or execute downloaded applications.
 - Internet access is required only when visiting an external download site.

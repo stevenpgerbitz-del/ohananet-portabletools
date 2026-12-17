@@ -67,6 +67,39 @@
         "christitustechwinutil",
         "winutil"
       ]
+    },
+    {
+      "name": "KeePass",
+      "description": "Offline password vault and password generator · Windows installer and portable ZIP",
+      "url": "https://keepass.info/download.html",
+      "aliases": [
+        "keepass"
+      ]
+    },
+    {
+      "name": "KeePassXC",
+      "description": "Cross-platform offline password vault compatible with KDBX files",
+      "url": "https://keepassxc.org/download/",
+      "aliases": [
+        "keepassxc"
+      ]
+    },
+    {
+      "name": "Bitwarden",
+      "description": "Password manager with optional cross-device synchronization",
+      "url": "https://bitwarden.com/download/",
+      "aliases": [
+        "bitwarden"
+      ]
+    },
+    {
+      "name": "Password Safe",
+      "description": "Local password manager with Windows and portable options",
+      "url": "https://pwsafe.org/",
+      "aliases": [
+        "passwordsafe",
+        "pwsafe"
+      ]
     }
   ],
   "desktop": [

@@ -1,4 +1,4 @@
-OHANANET PORTABLE TOOLKIT | v0.12 AUTOMATIC INSTALLER
+OHANANET PORTABLE TOOLKIT | v0.13 AUTOMATIC INSTALLER
 
 1. Extract this entire ZIP to a folder on your Windows computer,
    for example Downloads. Do not extract directly onto Ventoy.
@@ -40,6 +40,9 @@ GENERAL IT TOOLS
 Includes BCUninstaller, IrfanView and Chris Titus Tech WinUtil. Review
 WinUtil source and instructions; no remote script is run automatically.
 Check software license terms before using on a work computer.
+Password managers: KeePass, KeePassXC, Bitwarden and Password Safe.
+Save installer/portable packages only; keep actual vaults and recovery
+codes separate from this general-purpose toolkit.
 
 RUST TOOLS
 After opening the catalog, click Settings, then Rust tools to see the 15 available tools.
@@ -54,4 +57,4 @@ Properties > Unblock may be needed for a downloaded ZIP before extraction.
 If your organization blocks scripts, ask your administrator for permission.
 
 All installer files must remain together after extraction. The payload is
-the same v0.12 toolkit as the manually copied release.
+the same v0.13 toolkit as the manually copied release.

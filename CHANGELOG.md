@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13
+
+- Added KeePass, KeePassXC, Bitwarden and Password Safe download links
+  and package recognition under General IT tools.
+- Documented keeping actual credential vaults separate from the toolkit.
+
 ## 0.12
 
 - Added Stardock Fences, BCUninstaller, IrfanView and Chris Titus Tech WinUtil.
