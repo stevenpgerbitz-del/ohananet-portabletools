@@ -43,6 +43,15 @@
   ],
   "desktop": [
     {
+      "name": "Microsoft PowerToys",
+      "description": "Windows productivity and customization utilities, including FancyZones and PowerRename",
+      "url": "https://github.com/microsoft/PowerToys/releases/latest",
+      "aliases": [
+        "microsoftpowertoys",
+        "powertoys"
+      ]
+    },
+    {
       "name": "Rainmeter",
       "description": "Desktop widgets and system monitoring",
       "url": "https://www.rainmeter.net/",

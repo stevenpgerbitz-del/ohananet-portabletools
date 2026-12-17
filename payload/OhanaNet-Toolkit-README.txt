@@ -1,4 +1,4 @@
-OHANANET PORTABLE TOOLKIT  |  v0.10
+OHANANET PORTABLE TOOLKIT  |  v0.11
 Windows pilot - 2026-12-17
 
 INSTALL
@@ -52,7 +52,7 @@ Windows path to paste into File Explorer. Browse folder opens a browser
 directory listing (if your browser permits local folder navigation).
 The catalog is never an automatic installer or boot menu.
 
-UPDATES (v0.10)
+UPDATES (v0.11)
 - Settings > Update toolkit shows the installed version and launcher.
 - In File Explorer run OhanaNet-Toolkit\CHECK FOR UPDATES.cmd.
 - The updater checks the GitHub repository for a newer release on demand,
@@ -63,10 +63,10 @@ UPDATES (v0.10)
 - New general and desktop links are maintained in Tool-downloads.json;
   Rust downloader package definitions remain in Rust-tools.json.
 
-TOOL DOWNLOADS (v0.10)
+TOOL DOWNLOADS (v0.11)
 - Open Settings to find tool collections.
-- Desktop Customization links to Rainmeter, Windhawk, the Mond skin
-  download page, and Monterey Rainmeter releases. Save these files to
+- Desktop Customization links to Microsoft PowerToys, Rainmeter, Windhawk,
+  the Mond skin download page, and Monterey Rainmeter releases. Save these files to
   Programs. The catalog recognizes .rmskin packages; Mond and Monterey
   require Rainmeter. Review third-party skins and mods before running.
 - General IT tools links to official publisher download pages for 7-Zip,

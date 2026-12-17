@@ -1,4 +1,4 @@
-# OhanaNet Portable Toolkit v0.10 - Windows PowerShell 5.1
+# OhanaNet Portable Toolkit v0.11 - Windows PowerShell 5.1
 # Reads file metadata only. Does not run or modify cataloged files.
 [CmdletBinding()]
 param([switch]$NoOpen)

@@ -1,4 +1,4 @@
-OHANANET PORTABLE TOOLKIT | v0.10 AUTOMATIC INSTALLER
+OHANANET PORTABLE TOOLKIT | v0.11 AUTOMATIC INSTALLER
 
 1. Extract this entire ZIP to a folder on your Windows computer,
    for example Downloads. Do not extract directly onto Ventoy.
@@ -32,8 +32,8 @@ Extract and run INSTALL.cmd after reviewing the update; existing files
 are kept. The updater never installs or executes downloaded code.
 
 DESKTOP CUSTOMIZATION
-Open Settings, then Desktop Customization for Rainmeter, Windhawk, Mond
-and Monterey Rainmeter download links. Save packages to Programs and
+Open Settings, then Desktop Customization for Microsoft PowerToys,
+Rainmeter, Windhawk, Mond and Monterey Rainmeter download links. Save packages to Programs and
 rescan. Mond and Monterey require Rainmeter. No apps install automatically.
 
 RUST TOOLS
@@ -49,4 +49,4 @@ Properties > Unblock may be needed for a downloaded ZIP before extraction.
 If your organization blocks scripts, ask your administrator for permission.
 
 All installer files must remain together after extraction. The payload is
-the same v0.10 toolkit as the manually copied release.
+the same v0.11 toolkit as the manually copied release.

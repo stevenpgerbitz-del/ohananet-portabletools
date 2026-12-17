@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11
+
+- Added Microsoft PowerToys to Desktop Customization with its official GitHub
+  release link and installer recognition.
+
 ## 0.10
 
 - Added Settings > Update toolkit and a download-only GitHub update checker.
