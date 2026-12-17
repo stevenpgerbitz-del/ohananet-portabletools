@@ -39,6 +39,34 @@
       "aliases": [
         "crystaldiskmark"
       ]
+    },
+    {
+      "name": "BCUninstaller",
+      "description": "Free, open-source bulk application removal",
+      "url": "https://www.bcuninstaller.com/",
+      "aliases": [
+        "bcuninstaller",
+        "bulkcrapuninstaller",
+        "bcu"
+      ]
+    },
+    {
+      "name": "IrfanView",
+      "description": "Compact image viewer, editing and batch conversion · Free for non-commercial use",
+      "url": "https://www.irfanview.com/",
+      "aliases": [
+        "irfanview"
+      ]
+    },
+    {
+      "name": "Chris Titus Tech WinUtil",
+      "description": "Windows software, tweaks and maintenance · Review source before running; system changes require admin",
+      "url": "https://github.com/ChrisTitusTech/winutil",
+      "linkLabel": "Official project / instructions",
+      "aliases": [
+        "christitustechwinutil",
+        "winutil"
+      ]
     }
   ],
   "desktop": [
@@ -82,6 +110,16 @@
       "url": "https://github.com/creewick/MontereyRainmeter/releases",
       "aliases": [
         "montereyrainmeter"
+      ]
+    },
+    {
+      "name": "Stardock Fences",
+      "description": "Organize desktop shortcuts and files into groups · Paid software with trial",
+      "url": "https://www.stardock.com/products/fences/",
+      "linkLabel": "Official trial / download",
+      "aliases": [
+        "stardockfences",
+        "fences"
       ]
     }
   ]

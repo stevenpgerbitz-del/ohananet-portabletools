@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12
+
+- Added Stardock Fences, BCUninstaller, IrfanView and Chris Titus Tech WinUtil.
+- Added package recognition, licensing notes and a project link for WinUtil
+  without any automatic remote PowerShell execution.
+
 ## 0.11
 
 - Added Microsoft PowerToys to Desktop Customization with its official GitHub

@@ -424,6 +424,10 @@
         ['Mond', /(?:^|[^a-z0-9])mond(?=[^a-z0-9]|$)/],
         ['Rainmeter', /(?:^|[^a-z0-9])rainmeter(?=[^a-z0-9]|$)/],
         ['Microsoft PowerToys', /(?:^|[^a-z0-9])powertoys(?=(?:user|machine)?setup(?:[^a-z0-9]|$)|[^a-z0-9]|$)/],
+        ['Stardock Fences', /(?:^|[^a-z0-9])fences(?=\d|[^a-z0-9]|$)/],
+        ['BCUninstaller', /(?:^|[^a-z0-9])(?:bcuninstaller|bulk[ _-]?crap[ _-]?uninstaller)(?=\d|[^a-z0-9]|$)/],
+        ['IrfanView', /(?:^|[^a-z0-9])(?:irfanview(?=\d|[^a-z0-9]|$)|iview\d{2,4}(?=[^a-z0-9]|$))/],
+        ['Chris Titus Tech WinUtil', /(?:^|[^a-z0-9])winutil(?=[^a-z0-9]|$)/],
         ['Windhawk', /(?:^|[^a-z0-9])windhawk(?=[^a-z0-9]|$)/]
     ];
     function topFolder(file) {
@@ -513,6 +517,10 @@
         return rustTools.find(tool => tool.name.toLowerCase() === parts[1].toLowerCase()) || null;
     }
     function detectProgram(file) {
+        // Recognize a saved WinUtil script without classifying arbitrary scripts as apps.
+        if (file.category === 'scripts' && /^winutil(?:[._-]v?\d+(?:[._-]\d+)*)?\.ps1$/i.test(file.name)) {
+            return { name: 'Chris Titus Tech WinUtil', version: '', source: 'Name detected' };
+        }
         if (!['applications', 'archives'].includes(file.category)) return null;
         const rustTool = rustToolFor(file);
         if (rustTool) {

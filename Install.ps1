@@ -1,4 +1,4 @@
-# OhanaNet Portable Toolkit 0.11 - safe offline Windows installer
+# OhanaNet Portable Toolkit 0.12 - safe offline Windows installer
 # Replace only the toolkit's three managed root items, with rollback.
 $ErrorActionPreference = 'Stop'
 
@@ -87,7 +87,7 @@ function Show-Drive {
 }
 
 try {
-    Write-Host 'OhanaNet Portable Toolkit 0.11 Installer' -ForegroundColor Cyan
+    Write-Host 'OhanaNet Portable Toolkit 0.12 Installer' -ForegroundColor Cyan
     Write-Host 'Only toolkit files will be replaced. Your ISOs, programs and Rust Tools folder are not touched.'
     Write-Host ''
 
