@@ -1,4 +1,4 @@
-OHANANET PORTABLE TOOLKIT | v0.13 AUTOMATIC INSTALLER
+OHANANET PORTABLE TOOLKIT | v0.14 AUTOMATIC INSTALLER
 
 1. Extract this entire ZIP to a folder on your Windows computer,
    for example Downloads. Do not extract directly onto Ventoy.
@@ -44,6 +44,12 @@ Password managers: KeePass, KeePassXC, Bitwarden and Password Safe.
 Save installer/portable packages only; keep actual vaults and recovery
 codes separate from this general-purpose toolkit.
 
+WEB BROWSERS
+Open Settings > Web Browsers for current Chrome, Firefox, Waterfox,
+Microsoft Edge, Brave and Vivaldi download pages. General IT tools also
+includes UNetbootin, Angry IP Scanner and WinDirStat Portable, plus
+FileZilla, PuTTY and qBittorrent.
+
 RUST TOOLS
 After opening the catalog, click Settings, then Rust tools to see the 15 available tools.
 To download, open the OhanaNet-Toolkit folder on the drive in File
@@ -57,4 +63,4 @@ Properties > Unblock may be needed for a downloaded ZIP before extraction.
 If your organization blocks scripts, ask your administrator for permission.
 
 All installer files must remain together after extraction. The payload is
-the same v0.13 toolkit as the manually copied release.
+the same v0.14 toolkit as the manually copied release.

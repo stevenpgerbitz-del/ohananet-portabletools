@@ -1,4 +1,4 @@
-OHANANET PORTABLE TOOLKIT  |  v0.13
+OHANANET PORTABLE TOOLKIT  |  v0.14
 Windows pilot - 2026-12-17
 
 INSTALL
@@ -52,7 +52,7 @@ Windows path to paste into File Explorer. Browse folder opens a browser
 directory listing (if your browser permits local folder navigation).
 The catalog is never an automatic installer or boot menu.
 
-UPDATES (v0.13)
+UPDATES (v0.14)
 - Settings > Update toolkit shows the installed version and launcher.
 - In File Explorer run OhanaNet-Toolkit\CHECK FOR UPDATES.cmd.
 - The updater checks the GitHub repository for a newer release on demand,
@@ -63,7 +63,7 @@ UPDATES (v0.13)
 - New general and desktop links are maintained in Tool-downloads.json;
   Rust downloader package definitions remain in Rust-tools.json.
 
-TOOL DOWNLOADS (v0.13)
+TOOL DOWNLOADS (v0.14)
 - Open Settings to find tool collections.
 - Desktop Customization links to Microsoft PowerToys, Rainmeter, Windhawk,
   the Mond skin download page, Monterey Rainmeter and Stardock Fences. Save these files to
@@ -75,11 +75,16 @@ TOOL DOWNLOADS (v0.13)
   IrfanView is free for non-commercial use. Review license terms.
   WinUtil can change system settings; its project link is provided for
   review rather than running a downloaded script.
+  Also includes UNetbootin, Angry IP Scanner and WinDirStat Portable,
+  plus FileZilla Client, PuTTY and qBittorrent. Use network scanners
+  only on networks you are authorized to scan.
   Password utilities: KeePass, KeePassXC, Bitwarden and Password Safe.
   Keep actual vaults, key files, exports and recovery codes separate;
   the portable toolkit is a software catalog, not a password vault.
   Save desired packages to Programs on the drive, creating it if needed.
   The browser does not install or execute downloaded applications.
+- Web Browsers provides current official download pages for Chrome,
+  Firefox, Waterfox, Edge, Brave and Vivaldi. Versions are not pinned.
 - Internet access is required only when visiting an external download site.
 - No automatic system or toolkit updates are performed.
 

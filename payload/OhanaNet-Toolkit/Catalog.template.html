@@ -173,6 +173,11 @@
             <span class="settings-info"><strong>General IT tools</strong><small>Diagnostics, storage and everyday utilities</small></span>
             <span aria-hidden="true">›</span>
         </button>
+        <button id="browser-tools-button" class="settings-link" type="button">
+            <span class="mark" aria-hidden="true">WEB</span>
+            <span class="settings-info"><strong>Web Browsers</strong><small>Current browser downloads</small></span>
+            <span aria-hidden="true">›</span>
+        </button>
         <button id="desktop-tools-button" class="settings-link" type="button">
             <span class="mark" aria-hidden="true">UI</span>
             <span class="settings-info"><strong>Desktop Customization</strong><small>Windows productivity, widgets, skins and interface mods</small></span>
@@ -204,12 +209,25 @@
         <button id="close-general-tools" type="button">Close</button>
     </div>
     <div class="rust-instructions">
-        <p>Open an official publisher download page and save the package to your Programs folder.</p>
+        <p>Open a publisher or PortableApps download page and save the package to your Programs folder.</p>
         <span class="path" id="general-download-path"></span>
         <button id="general-copy-path" type="button">Copy Programs path</button>
         <p class="muted" style="margin: 10px 0 0">Internet required for downloads. Create Programs if needed, then run START HERE.cmd to refresh.</p>
     </div>
     <div id="general-tools-list" class="list-panel"></div>
+</dialog>
+<dialog id="browser-tools" aria-labelledby="browser-title">
+    <button class="settings-back" type="button" id="browser-back">← Settings</button>
+    <div class="dialog-head">
+        <h2 id="browser-title">Web Browsers</h2>
+        <button id="close-browser-tools" type="button">Close</button>
+    </div>
+    <div class="rust-instructions">
+        <p>Open the official download page for the current stable version. Save the installer to your Programs folder, then rescan.</p>
+        <span class="path" id="browser-download-path"></span>
+        <button id="browser-copy-path" type="button">Copy Programs path</button>
+    </div>
+    <div id="browser-tools-list" class="list-panel"></div>
 </dialog>
 <dialog id="desktop-tools" aria-labelledby="desktop-title">
     <button class="settings-back" type="button" id="desktop-back">← Settings</button>
@@ -416,9 +434,19 @@
         ['Rufus', /\brufus\b/],
         ['Notepad++', /\bnotepad\+\+|^npp(?:[._ -]|$)/],
         ['VLC', /\bvlc\b/],
-        ['Firefox', /\bfirefox\b/],
+        ['Mozilla Firefox', /(?:^|[^a-z0-9])firefox(?=portable|setup|\d|[^a-z0-9]|$)/],
+        ['Google Chrome', /(?:^|[^a-z0-9])(?:googlechrome(?=portable|standalone|enterprise|setup|\d|[^a-z0-9]|$)|chrome(?=setup|portable|standalone|\d|[^a-z0-9]|$))/],
+        ['Waterfox', /(?:^|[^a-z0-9])waterfox(?=portable|setup|\d|[^a-z0-9]|$)/],
+        ['Microsoft Edge', /(?:^|[^a-z0-9])(?:microsoftedge|msedge)(?=setup|enterprise|standalone|\d|[^a-z0-9]|$)/],
+        ['Brave', /(?:^|[^a-z0-9])brave(?:browser)?(?=standalone|setup|portable|\d|[^a-z0-9]|$)/],
+        ['Vivaldi', /(?:^|[^a-z0-9])vivaldi(?=setup|portable|\d|[^a-z0-9]|$)/],
         ['WinRAR', /\bwinrar\b/],
-        ['PuTTY', /\bputty\b/],
+        ['PuTTY', /(?:^|[^a-z0-9])putty(?=portable|setup|\d|[^a-z0-9]|$)/],
+        ['UNetbootin', /(?:^|[^a-z0-9])unetbootin(?=portable|\d|[^a-z0-9]|$)/],
+        ['Angry IP Scanner', /(?:^|[^a-z0-9])(?:angry[ _-]?ip[ _-]?scanner|ipscan)(?=portable|setup|\d|[^a-z0-9]|$)/],
+        ['WinDirStat', /(?:^|[^a-z0-9])windirstat(?=portable|setup|\d|[^a-z0-9]|$)/],
+        ['FileZilla Client', /(?:^|[^a-z0-9])filezilla(?![ _-]?server)(?=client|portable|\d|[^a-z0-9]|$)/],
+        ['qBittorrent', /(?:^|[^a-z0-9])qbittorrent(?=portable|setup|\d|[^a-z0-9]|$)/],
         ['CrystalDiskInfo', /\bcrystaldiskinfo\b/],
         ['Monterey Rainmeter', /(?:^|[^a-z0-9])monterey(?:[-_ ]?rainmeter)?(?=[^a-z0-9]|$)/],
         ['Mond', /(?:^|[^a-z0-9])mond(?=[^a-z0-9]|$)/],
@@ -901,9 +929,11 @@
     const updateDialog = byId('update-toolkit');
     const generalDialog = byId('general-tools');
     const desktopDialog = byId('desktop-tools');
+    const browserDialog = byId('browser-tools');
     const rustDialog = byId('rust-tools');
     const generalTools = catalog.downloadTools.general;
     const desktopTools = catalog.downloadTools.desktop;
+    const browserTools = catalog.downloadTools.browsers || [];
     const programsFolder = files.find(file => file.folder.toLowerCase() === 'programs')?.folder || 'Programs';
     const programsLocation = { path: programsFolder + '\\' };
 
@@ -929,6 +959,10 @@
     byId('close-settings').onclick = () => settingsDialog.close();
     byId('rust-back').onclick = () => backToSettings(rustDialog);
     byId('general-back').onclick = () => backToSettings(generalDialog);
+    byId('browser-back').onclick = () => backToSettings(browserDialog);
+    byId('close-browser-tools').onclick = () => browserDialog.close();
+    byId('browser-download-path').textContent = fullPath(programsLocation);
+    byId('browser-copy-path').onclick = () => copyPath(programsLocation, byId('browser-copy-path'));
     byId('desktop-back').onclick = () => backToSettings(desktopDialog);
     byId('close-desktop-tools').onclick = () => desktopDialog.close();
     byId('close-general-tools').onclick = () => generalDialog.close();
@@ -966,6 +1000,7 @@
         targetDialog.showModal();
     }
     byId('general-tools-button').onclick = () => openDownloadCollection(generalDialog, 'general-tools-list', generalTools);
+    byId('browser-tools-button').onclick = () => openDownloadCollection(browserDialog, 'browser-tools-list', browserTools);
     byId('desktop-tools-button').onclick = () => openDownloadCollection(desktopDialog, 'desktop-tools-list', desktopTools);
     const rustLauncher = { path: 'OhanaNet-Toolkit\\DOWNLOAD RUST TOOLS.cmd' };
     byId('rust-download-path').textContent = fullPath(rustLauncher);

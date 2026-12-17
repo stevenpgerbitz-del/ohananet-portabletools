@@ -100,6 +100,61 @@
         "passwordsafe",
         "pwsafe"
       ]
+    },
+    {
+      "name": "UNetbootin Portable",
+      "description": "Create bootable Linux USB drives · PortableApps package",
+      "url": "https://portableapps.com/apps/utilities/unetbootin-portable",
+      "linkLabel": "Portable download",
+      "aliases": [
+        "unetbootin",
+        "unetbootinportable"
+      ]
+    },
+    {
+      "name": "Angry IP Scanner Portable",
+      "description": "Discover hosts on networks you are authorized to scan · PortableApps package",
+      "url": "https://portableapps.com/apps/utilities/angry-ip-scanner-portable",
+      "linkLabel": "Portable download",
+      "aliases": [
+        "angryipscanner",
+        "angryipscannerportable"
+      ]
+    },
+    {
+      "name": "WinDirStat Portable",
+      "description": "Disk usage visualization and cleanup · PortableApps package",
+      "url": "https://portableapps.com/apps/utilities/windirstat_portable",
+      "linkLabel": "Portable download",
+      "aliases": [
+        "windirstat",
+        "windirstatportable"
+      ]
+    },
+    {
+      "name": "FileZilla Client",
+      "description": "FTP, FTPS and SFTP file transfer client",
+      "url": "https://filezilla-project.org/download.php?type=client",
+      "aliases": [
+        "filezilla",
+        "filezillaclient"
+      ]
+    },
+    {
+      "name": "PuTTY",
+      "description": "SSH, Telnet and serial terminal client",
+      "url": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
+      "aliases": [
+        "putty"
+      ]
+    },
+    {
+      "name": "qBittorrent",
+      "description": "Open-source BitTorrent client",
+      "url": "https://www.qbittorrent.org/download",
+      "aliases": [
+        "qbittorrent"
+      ]
     }
   ],
   "desktop": [
@@ -153,6 +208,60 @@
       "aliases": [
         "stardockfences",
         "fences"
+      ]
+    }
+  ],
+  "browsers": [
+    {
+      "name": "Google Chrome",
+      "description": "Chrome browser · Official current stable download",
+      "url": "https://www.google.com/chrome/",
+      "aliases": [
+        "googlechrome",
+        "chrome"
+      ]
+    },
+    {
+      "name": "Mozilla Firefox",
+      "description": "Firefox browser · Official current stable download",
+      "url": "https://www.mozilla.org/firefox/new/",
+      "aliases": [
+        "mozillafirefox",
+        "firefox"
+      ]
+    },
+    {
+      "name": "Waterfox",
+      "description": "Firefox-based browser · Official stable download",
+      "url": "https://www.waterfox.com/download/",
+      "aliases": [
+        "waterfox"
+      ]
+    },
+    {
+      "name": "Microsoft Edge",
+      "description": "Microsoft browser · Official current stable download",
+      "url": "https://explore.microsoft.com/en-us/edge/download",
+      "aliases": [
+        "microsoftedge",
+        "edge"
+      ]
+    },
+    {
+      "name": "Brave",
+      "description": "Privacy-focused Chromium-based browser",
+      "url": "https://brave.com/download/",
+      "aliases": [
+        "brave",
+        "bravebrowser"
+      ]
+    },
+    {
+      "name": "Vivaldi",
+      "description": "Customizable Chromium-based browser",
+      "url": "https://vivaldi.com/download/",
+      "aliases": [
+        "vivaldi"
       ]
     }
   ]

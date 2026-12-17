@@ -16,8 +16,8 @@ disks, install Ventoy, or delete ISO, Programs, or Rust Tools folders.
 
 ## Download tools and keep the toolkit current
 
-Open Settings in the catalog for General IT Tools, Desktop Customization, and
-Rust Tools. The latter also offers a download-only script. The catalog is offline;
+Open Settings in the catalog for General IT Tools, Web Browsers, Desktop Customization,
+and Rust Tools. The latter also offers a download-only script. The catalog is offline;
 opening external links or explicitly running a downloader requires Internet.
 
 For updates, open **Settings > Update toolkit** and run the named
@@ -31,7 +31,7 @@ execute downloaded code or alter Windows security policy.
 All source lives in this repository. Keep existing features and avoid touching
 users' ISO or application files.
 
-- General and desktop download links: `payload/OhanaNet-Toolkit/Tool-downloads.json`.
+- General, browser and desktop download links: `payload/OhanaNet-Toolkit/Tool-downloads.json`.
 - Rust package selectors: `payload/OhanaNet-Toolkit/Rust-tools.json`.
 - UI / detection: `payload/OhanaNet-Toolkit/Catalog.template.html`.
 - Scanner / version: `payload/OhanaNet-Toolkit/Scan.ps1`, `Toolkit-version.txt`.

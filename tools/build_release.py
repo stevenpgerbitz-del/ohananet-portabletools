@@ -26,7 +26,7 @@ FILES = [
 ]
 # Validate the link catalog before packaging.
 links = json.loads((SUPPORT / "Tool-downloads.json").read_text(encoding="utf-8"))
-assert set(links) == {"general", "desktop"}
+assert set(links) == {"general", "desktop", "browsers"}
 for collection in links.values():
     assert isinstance(collection, list)
     for link in collection:

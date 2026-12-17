@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14
+
+- Added UNetbootin, Angry IP Scanner and WinDirStat Portable, FileZilla Client,
+  PuTTY and qBittorrent download links and recognition.
+- Added Web Browsers with six official current download pages and package
+  recognition.
+
 ## 0.13
 
 - Added KeePass, KeePassXC, Bitwarden and Password Safe download links
