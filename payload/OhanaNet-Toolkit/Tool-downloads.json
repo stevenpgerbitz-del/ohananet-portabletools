@@ -1,0 +1,79 @@
+{
+  "general": [
+    {
+      "name": "7-Zip",
+      "description": "Archive and compression utility",
+      "url": "https://www.7-zip.org/download.html",
+      "aliases": [
+        "7zip"
+      ]
+    },
+    {
+      "name": "Rufus",
+      "description": "Bootable USB creation",
+      "url": "https://rufus.ie/en/#download",
+      "aliases": [
+        "rufus"
+      ]
+    },
+    {
+      "name": "Sysinternals Suite",
+      "description": "Windows diagnostics and troubleshooting",
+      "url": "https://learn.microsoft.com/sysinternals/downloads/sysinternals-suite",
+      "aliases": [
+        "sysinternalssuite"
+      ]
+    },
+    {
+      "name": "CrystalDiskInfo",
+      "description": "Drive health and SMART monitoring",
+      "url": "https://crystalmark.info/en/software/CrystalDiskInfo/",
+      "aliases": [
+        "crystaldiskinfo"
+      ]
+    },
+    {
+      "name": "CrystalDiskMark",
+      "description": "Storage performance benchmarking",
+      "url": "https://crystalmark.info/en/download/",
+      "aliases": [
+        "crystaldiskmark"
+      ]
+    }
+  ],
+  "desktop": [
+    {
+      "name": "Rainmeter",
+      "description": "Desktop widgets and system monitoring",
+      "url": "https://www.rainmeter.net/",
+      "aliases": [
+        "rainmeter"
+      ]
+    },
+    {
+      "name": "Windhawk",
+      "description": "Windows interface mods and customization",
+      "url": "https://windhawk.net/",
+      "aliases": [
+        "windhawk"
+      ]
+    },
+    {
+      "name": "Mond",
+      "description": "Minimal clock and date skin · Requires Rainmeter",
+      "url": "https://visualskins.com/skin/mond",
+      "linkLabel": "Skin download",
+      "aliases": [
+        "mond"
+      ]
+    },
+    {
+      "name": "Monterey Rainmeter",
+      "description": "Weather, calendar and desktop widget pack · Requires Rainmeter",
+      "url": "https://github.com/creewick/MontereyRainmeter/releases",
+      "aliases": [
+        "montereyrainmeter"
+      ]
+    }
+  ]
+}

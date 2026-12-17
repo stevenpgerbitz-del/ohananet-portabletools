@@ -1,0 +1,4 @@
+payload/OhanaNet-Toolkit/catalog.html
+payload/OhanaNet-Toolkit/catalog-*.tmp
+__pycache__/
+*.partial

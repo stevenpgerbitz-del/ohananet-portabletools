@@ -1,0 +1,136 @@
+[
+  {
+    "name": "Argus",
+    "category": "System monitoring",
+    "repo": "Ray-lea/Argus",
+    "patterns": [
+      "^Argus.*x64\\.exe$",
+      "^Argus.*x64.*setup\\.exe$",
+      "^Argus(?:[-_.]portable)?\\.exe$"
+    ]
+  },
+  {
+    "name": "RustyFiles",
+    "category": "File manager",
+    "repo": "gelenmedya/rustyfiles",
+    "patterns": [
+      "^rustyfiles-win-Portable\\.zip$",
+      "^rustyfiles-win-Setup\\.exe$",
+      "^rustyfiles-win-x64\\.7z$"
+    ]
+  },
+  {
+    "name": "WinRust",
+    "category": "Desktop shell",
+    "repo": "Lemxy/WinRust",
+    "patterns": [
+      "^WinRust\\.exe$"
+    ]
+  },
+  {
+    "name": "EdenExplorer",
+    "category": "File manager",
+    "repo": "mtucciarone/EdenExplorer",
+    "patterns": [
+      "^EdenExplorer.*(?:x86-64|x86_64|x64).*\\.exe$"
+    ]
+  },
+  {
+    "name": "Microsoft Edit",
+    "category": "Text editor",
+    "repo": "microsoft/edit",
+    "patterns": [
+      "^edit.*(?:x86_64|x64|amd64).*windows.*\\.zip$",
+      "^edit.*windows.*(?:x86_64|x64|amd64).*\\.zip$"
+    ]
+  },
+  {
+    "name": "Microsoft Coreutils",
+    "category": "Command-line utilities",
+    "repo": "microsoft/coreutils",
+    "patterns": [
+      "^coreutils-.*-x64\\.exe$",
+      "^.*(?:x64|x86_64|amd64).*\\.msi$",
+      "^.*(?:x64|x86_64|amd64).*\\.zip$"
+    ]
+  },
+  {
+    "name": "WezTerm",
+    "category": "Terminal",
+    "repo": "wezterm/wezterm",
+    "patterns": [
+      "^WezTerm-windows-.*\\.zip$",
+      "^WezTerm-.*-setup\\.exe$"
+    ]
+  },
+  {
+    "name": "Alacritty",
+    "category": "Terminal",
+    "repo": "alacritty/alacritty",
+    "patterns": [
+      "^Alacritty.*portable\\.exe$",
+      "^Alacritty.*\\.msi$"
+    ]
+  },
+  {
+    "name": "RustDesk",
+    "category": "Remote desktop",
+    "repo": "rustdesk/rustdesk",
+    "patterns": [
+      "^rustdesk-.*-x86_64\\.exe$",
+      "^rustdesk-.*-x86_64\\.msi$"
+    ]
+  },
+  {
+    "name": "Czkawka",
+    "category": "Duplicate file finder",
+    "repo": "qarmin/czkawka",
+    "patterns": [
+      "^windows_czkawka_gui.*\\.zip$",
+      "^windows_krokiet_on_windows.*\\.exe$"
+    ]
+  },
+  {
+    "name": "ripgrep",
+    "category": "File content search",
+    "repo": "BurntSushi/ripgrep",
+    "patterns": [
+      "^ripgrep-.*-x86_64-pc-windows-msvc\\.zip$"
+    ]
+  },
+  {
+    "name": "Nushell",
+    "category": "Command-line shell",
+    "repo": "nushell/nushell",
+    "patterns": [
+      "^nu-.*-x86_64-pc-windows-msvc\\.zip$",
+      "^nu-.*-x86_64-pc-windows-msvc\\.msi$"
+    ]
+  },
+  {
+    "name": "Bottom",
+    "category": "Resource monitoring",
+    "repo": "ClementTsang/bottom",
+    "patterns": [
+      "^bottom.*x86_64-pc-windows-msvc\\.zip$",
+      "^bottom.*(?:x86_64|x64).*\\.msi$"
+    ]
+  },
+  {
+    "name": "Dust",
+    "category": "Disk usage analyzer",
+    "repo": "bootandy/dust",
+    "patterns": [
+      "^dust-.*-x86_64-pc-windows-msvc\\.zip$"
+    ]
+  },
+  {
+    "name": "WacOS",
+    "category": "macOS-style Windows shell",
+    "repo": "renzyxreal/WacOS",
+    "patterns": [
+      "^WacOS-build-\\d+\\.zip$",
+      "^WacOS-\\d{4}[-_.]?\\d{2}[-_.]?\\d{2}\\.zip$"
+    ]
+  }
+]

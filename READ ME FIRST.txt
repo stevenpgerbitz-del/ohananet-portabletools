@@ -1,0 +1,52 @@
+OHANANET PORTABLE TOOLKIT | v0.10 AUTOMATIC INSTALLER
+
+1. Extract this entire ZIP to a folder on your Windows computer,
+   for example Downloads. Do not extract directly onto Ventoy.
+2. Plug in your Ventoy drive.
+3. Double-click INSTALL.cmd. No admin elevation is requested.
+4. Verify the drive letter, name and capacity shown. Press Enter to
+   select the detected Ventoy drive, or enter another eligible drive.
+5. Type the confirmation displayed, e.g. INSTALL D:
+6. After installation, double-click START HERE.cmd on the Ventoy drive.
+
+The installer replaces only these three managed root items:
+  OhanaNet-Toolkit (folder)
+  START HERE.cmd
+  OhanaNet-Toolkit-README.txt
+
+The previous generated catalog is replaced on the next START HERE scan.
+The installer checks for unexpected files or unrelated launchers and stops
+rather than deleting them. It stages and verifies copies via SHA-256, then
+moves old toolkit items aside before swapping in the new toolkit. It
+attempts rollback if a swap fails; a backup is retained if rollback or
+cleanup fails. Close any open toolkit windows before installing.
+
+The ISO, Programs and Rust Tools folders, and Ventoy boot partitions,
+are not modified.
+
+NEW: TOOLKIT UPDATES
+Open Settings > Update toolkit. Run CHECK FOR UPDATES.cmd from the
+OhanaNet-Toolkit folder on the drive. It checks the official GitHub
+repository and downloads a newer installer only after confirmation.
+Extract and run INSTALL.cmd after reviewing the update; existing files
+are kept. The updater never installs or executes downloaded code.
+
+DESKTOP CUSTOMIZATION
+Open Settings, then Desktop Customization for Rainmeter, Windhawk, Mond
+and Monterey Rainmeter download links. Save packages to Programs and
+rescan. Mond and Monterey require Rainmeter. No apps install automatically.
+
+RUST TOOLS
+After opening the catalog, click Settings, then Rust tools to see the 15 available tools.
+To download, open the OhanaNet-Toolkit folder on the drive in File
+Explorer and run DOWNLOAD RUST TOOLS.cmd. Internet access is required.
+This saves Windows x64 release packages to Rust Tools on the drive.
+It does not install, extract or launch any apps. Run START HERE.cmd again
+to see them in the catalog. Existing downloads are preserved.
+Windows execution policy and organizational security controls are respected.
+Only run scripts you have reviewed and trust. On a personal computer,
+Properties > Unblock may be needed for a downloaded ZIP before extraction.
+If your organization blocks scripts, ask your administrator for permission.
+
+All installer files must remain together after extraction. The payload is
+the same v0.10 toolkit as the manually copied release.
